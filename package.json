@@ -1,8 +1,7 @@
 {
-  "name": "databutton",
+  "name": "@iflow-mcp/databutton-mcp",
   "version": "0.1.0",
   "description": "A MCP server for Databutton",
-  "private": true,
   "type": "module",
   "bin": {
     "databutton": "./build/index.js"
